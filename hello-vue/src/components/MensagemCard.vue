@@ -1,68 +1,77 @@
 <!-- src/components/MensagemCard.vue -->
 <template>
-  <div class="card-mensagem">
-    <header>
+  <div class="card">
+    <h3 class="titulo">
       <slot name="titulo"></slot>
-    </header>
+    </h3>
 
-    <main>
+    <p class="conteudo">
       <slot name="conteudo"></slot>
-    </main>
+    </p>
 
-    <footer>
-      <span><slot name="autor"></slot></span> |
-      <span><slot name="data"></slot></span>
+    <div class="info">
+      <small>👤 <slot name="autor"></slot></small>
+      <small>🕒 <slot name="data"></slot></small>
+    </div>
 
-      <button @click="remover" class="btn-remover">Remover</button>
-    </footer>
+    <div class="acoes">
+      <button class="editar" @click="$emit('editar')">✏️ Editar</button>
+      <button class="remover" @click="$emit('remover')">🗑️ Excluir</button>
+    </div>
   </div>
 </template>
 
-<script setup>
-const props = defineProps({
-  id: Number
-})
-
-const emit = defineEmits(['remover'])
-
-function remover() {
-  emit('remover', props.id)
-}
-</script>
-
 <style scoped>
-.card-mensagem {
-  border: 1px solid var(--cor-primaria);
-  padding: 12px;
-  margin-bottom: 10px;
-  border-radius: 6px;
-  background-color: #fff;
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: #fff;
 }
 
-header {
-  font-weight: bold;
-  color: var(--cor-primaria);
-  margin-bottom: 5px;
+.titulo {
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: #222;
 }
 
-footer {
-  font-size: 0.9rem;
-  color: #555;
-  margin-top: 10px;
+.conteudo {
+  margin-bottom: 12px;
+}
+
+.info {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  color: #6b7280;
+  font-size: 14px;
 }
 
-.btn-remover {
-  padding: 4px 10px;
+.acoes {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+button {
   border: none;
-  background-color: var(--cor-primaria);
-  color: white;
-  border-radius: 3px;
+  padding: 6px 10px;
+  border-radius: 6px;
   cursor: pointer;
 }
-.btn-remover:hover {
+
+button.editar {
+  background: #3b82f6;
+  color: white;
+}
+
+button.remover {
+  background: #ef4444;
+  color: white;
+}
+
+button:hover {
   opacity: 0.9;
 }
 </style>

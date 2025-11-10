@@ -1,56 +1,50 @@
-<!-- src/App.vue -->
+<!-- template atualizado do App.vue -->
 <template>
-  <div class="container">
-    <h1 class="titulo">Mensagens da API</h1>
-
-    <!-- Estado de carregamento -->
-    <p v-if="carregando">Carregando mensagens...</p>
-
-    <!-- Estado de erro -->
-    <p v-else-if="erro">{{ erro }}</p>
-
-    <!-- Estado vazio -->
-    <p v-else-if="mensagens.length === 0">Nenhuma mensagem encontrada.</p>
-
-    <!-- Lista de mensagens -->
-    <MensagemCard v-else
-      v-for="msg in mensagens"
-      :key="msg.id"
-    >
-      <template #titulo>{{ msg.titulo }}</template>
-      <template #conteudo>{{ msg.conteudo }}</template>
-      <template #autor>{{ msg.autor }}</template>
-      <template #data>{{ formatarData(msg.data_criacao) }}</template>
-    </MensagemCard>
+  <div class="app">
+    <!-- Componente de Notificações -->
+    <Notification />
+    
+    <div class="container">
+      <h1 class="titulo">📚 Gerenciador de Recursos</h1>
+      <p class="subtitulo">Sistema completo de CRUD com recursos e sub-recursos</p>
+      
+      <!-- Componente de Lista de Recursos -->
+      <ResourceList />
+    </div>
   </div>
 </template>
 
+<!-- script atualizado do App.vue -->
 <script setup>
-import { ref, onMounted } from 'vue'
-import api from './services/api.js'
-import MensagemCard from './components/MensagemCard.vue'
+import Notification from './components/Notification.vue'
+import ResourceList from './components/ResourceList.vue'
+</script>
 
-const mensagens = ref([])
-const carregando = ref(true)
-const erro = ref(null)
-
-// formata a data ISO para o formato local (pt-BR)
-function formatarData(iso) {
-  return new Date(iso).toLocaleString('pt-BR', {
-    dateStyle: 'short',
-    timeStyle: 'short'
-  })
+<style scoped>
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px 0;
 }
 
-// busca as mensagens da API ao montar o componente
-onMounted(async () => {
-  try {
-    const resposta = await api.get('/mensagens')
-    mensagens.value = resposta.data
-  } catch (err) {
-    erro.value = err.response?.data?.message || 'Erro ao carregar mensagens.'
-  } finally {
-    carregando.value = false
-  }
-})
-</script>
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.titulo {
+  text-align: center;
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.subtitulo {
+  text-align: center;
+  color: rgba(255,255,255,0.9);
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+</style>

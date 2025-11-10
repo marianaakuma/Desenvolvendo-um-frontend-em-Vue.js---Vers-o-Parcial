@@ -1,72 +1,126 @@
-[
-  {
-    "id": 3,
-    "titulo": "Atualização do sistema",
-    "conteudo": "O servidor será atualizado para a versão 2.1 amanhã às 03h.",
-    "autor": "Admin",
-    "data_criacao": "2025-10-30T09:15:00Z"
-  },
-  {
-    "id": 4,
-    "titulo": "Problema com login",
-    "conteudo": "Alguém mais está tendo dificuldade para acessar com o Google?",
-    "autor": "Mariana",
-    "data_criacao": "2025-10-30T10:05:00Z"
-  },
-  {
-    "id": 5,
-    "titulo": "Dica de performance no Vue",
-    "conteudo": "Evite recriar objetos reativos desnecessariamente. Use `computed` e `watch` com cuidado.",
-    "autor": "João",
-    "data_criacao": "2025-10-30T11:45:00Z"
-  },
-  {
-    "id": 6,
-    "titulo": "Erro no backend resolvido",
-    "conteudo": "O problema de timeout nas requisições API foi corrigido.",
-    "autor": "Admin",
-    "data_criacao": "2025-10-31T08:30:00Z"
-  },
-  {
-    "id": 7,
-    "titulo": "Sugestão de funcionalidade",
-    "conteudo": "Seria ótimo se houvesse um modo escuro no painel!",
-    "autor": "Luciana",
-    "data_criacao": "2025-10-31T09:10:00Z"
-  },
-  {
-    "id": 8,
-    "titulo": "Evento da comunidade",
-    "conteudo": "Participe da live sobre Vue 4 no próximo sábado às 19h.",
-    "autor": "Equipe Vue Brasil",
-    "data_criacao": "2025-11-01T12:00:00Z"
-  },
-  {
-    "id": 9,
-    "titulo": "Erro de compilação no projeto",
-    "conteudo": "Após atualizar o Node, recebo um erro no build. Alguém sabe o motivo?",
-    "autor": "Carlos",
-    "data_criacao": "2025-11-01T15:20:00Z"
-  },
-  {
-    "id": 10,
-    "titulo": "Nova documentação disponível",
-    "conteudo": "A documentação atualizada do sistema foi publicada no portal interno.",
-    "autor": "Admin",
-    "data_criacao": "2025-11-02T07:45:00Z"
-  },
-  {
-    "id": 11,
-    "titulo": "Componente personalizado",
-    "conteudo": "Alguém tem um exemplo de componente de upload de imagem com preview?",
-    "autor": "Rafael",
-    "data_criacao": "2025-11-03T16:50:00Z"
-  },
-  {
-    "id": 12,
-    "titulo": "Manutenção programada",
-    "conteudo": "O sistema ficará indisponível por 30 minutos nesta quinta-feira para ajustes.",
-    "autor": "Admin",
-    "data_criacao": "2025-11-04T10:00:00Z"
-  }
-]
+{
+  "resources": [
+    {
+      "id": "1",
+      "titulo": "Atualização do sistema",
+      "conteudo": "O servidor será atualizado para a versão 2.1 amanhã às 03h.",
+      "autor": "Admin",
+      "data": "2025-10-30T09:15:00Z",
+      "status": "ativo"
+    },
+    {
+      "id": "2",
+      "titulo": "Problema com login",
+      "conteudo": "Alguém mais está tendo dificuldade para acessar com o Google?",
+      "autor": "Mariana",
+      "data": "2025-10-30T10:05:00Z",
+      "status": "ativo"
+    },
+    {
+      "id": "3",
+      "titulo": "Erro no backend resolvido",
+      "conteudo": "O problema de timeout nas requisições API foi corrigido.",
+      "autor": "Admin",
+      "data": "2025-10-31T08:30:00Z",
+      "status": "resolvido"
+    },
+    {
+      "id": "4",
+      "titulo": "Sugestão de funcionalidade",
+      "conteudo": "Seria ótimo se houvesse um modo escuro no painel!",
+      "autor": "Luciana",
+      "data": "2025-10-31T09:10:00Z",
+      "status": "pendente"
+    },
+    {
+      "id": "5",
+      "titulo": "Erro de compilação no projeto",
+      "conteudo": "Após atualizar o Node, recebo um erro no build. Alguém sabe o motivo?",
+      "autor": "Carlos",
+      "data": "2025-11-01T15:20:00Z",
+      "status": "ativo"
+    },
+    {
+      "id": "6",
+      "titulo": "Nova documentação disponível",
+      "conteudo": "A documentação atualizada do sistema foi publicada no portal interno.",
+      "autor": "Admin",
+      "data": "2025-11-02T07:45:00Z",
+      "status": "ativo"
+    },
+    {
+      "titulo": "Componente personalizado1",
+      "conteudo": "Alguém tem um exemplo de componente de upload de imagem com preview?",
+      "autor": "Rafael",
+      "status": "ativo",
+      "data": "2025-11-03T16:50:00Z",
+      "id": "7"
+    },
+    {
+      "id": "8",
+      "titulo": "Manutenção programada",
+      "conteudo": "O sistema ficará indisponível por 30 minutos nesta quinta-feira para ajustes.",
+      "autor": "Admin",
+      "data": "2025-11-04T10:00:00Z",
+      "status": "ativo"
+    }
+  ],
+  "subresources": [
+    {
+      "id": "1",
+      "resourceId": 1,
+      "conteudo": "Aviso importante sobre manutenção e atualização do servidor.",
+      "autor": "Sistema",
+      "data": "2025-10-30T09:20:00Z"
+    },
+    {
+      "id": "2",
+      "resourceId": 2,
+      "conteudo": "Relato de falha no login via Google; possível problema de autenticação.",
+      "autor": "Suporte",
+      "data": "2025-10-30T10:10:00Z"
+    },
+    {
+      "id": "3",
+      "resourceId": 3,
+      "conteudo": "Correção de bug técnico que afetava as requisições da API.",
+      "autor": "Dev Team",
+      "data": "2025-10-31T08:35:00Z"
+    },
+    {
+      "id": "4",
+      "resourceId": 4,
+      "conteudo": "Sugestão construtiva para melhorar a usabilidade com modo escuro.",
+      "autor": "UX Team",
+      "data": "2025-10-31T09:15:00Z"
+    },
+    {
+      "id": "5",
+      "resourceId": 5,
+      "conteudo": "Relato técnico sobre erro após atualização do Node.js.",
+      "autor": "Dev Team",
+      "data": "2025-11-01T15:25:00Z"
+    },
+    {
+      "id": "6",
+      "resourceId": 6,
+      "conteudo": "Notificação informando a disponibilidade da nova documentação.",
+      "autor": "Documentação",
+      "data": "2025-11-02T07:50:00Z"
+    },
+    {
+      "id": "7",
+      "resourceId": 7,
+      "conteudo": "Pedido de exemplo de componente para upload de imagens com visualização.",
+      "autor": "Frontend Team",
+      "data": "2025-11-03T16:55:00Z"
+    },
+    {
+      "id": "8",
+      "resourceId": 8,
+      "conteudo": "Aviso de manutenção agendada com tempo estimado de inatividade.",
+      "autor": "Sistema",
+      "data": "2025-11-04T10:05:00Z"
+    }
+  ]
+}
