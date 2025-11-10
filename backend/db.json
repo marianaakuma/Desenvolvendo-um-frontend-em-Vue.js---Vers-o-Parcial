@@ -1,0 +1,72 @@
+[
+  {
+    "id": 3,
+    "titulo": "Atualização do sistema",
+    "conteudo": "O servidor será atualizado para a versão 2.1 amanhã às 03h.",
+    "autor": "Admin",
+    "data_criacao": "2025-10-30T09:15:00Z"
+  },
+  {
+    "id": 4,
+    "titulo": "Problema com login",
+    "conteudo": "Alguém mais está tendo dificuldade para acessar com o Google?",
+    "autor": "Mariana",
+    "data_criacao": "2025-10-30T10:05:00Z"
+  },
+  {
+    "id": 5,
+    "titulo": "Dica de performance no Vue",
+    "conteudo": "Evite recriar objetos reativos desnecessariamente. Use `computed` e `watch` com cuidado.",
+    "autor": "João",
+    "data_criacao": "2025-10-30T11:45:00Z"
+  },
+  {
+    "id": 6,
+    "titulo": "Erro no backend resolvido",
+    "conteudo": "O problema de timeout nas requisições API foi corrigido.",
+    "autor": "Admin",
+    "data_criacao": "2025-10-31T08:30:00Z"
+  },
+  {
+    "id": 7,
+    "titulo": "Sugestão de funcionalidade",
+    "conteudo": "Seria ótimo se houvesse um modo escuro no painel!",
+    "autor": "Luciana",
+    "data_criacao": "2025-10-31T09:10:00Z"
+  },
+  {
+    "id": 8,
+    "titulo": "Evento da comunidade",
+    "conteudo": "Participe da live sobre Vue 4 no próximo sábado às 19h.",
+    "autor": "Equipe Vue Brasil",
+    "data_criacao": "2025-11-01T12:00:00Z"
+  },
+  {
+    "id": 9,
+    "titulo": "Erro de compilação no projeto",
+    "conteudo": "Após atualizar o Node, recebo um erro no build. Alguém sabe o motivo?",
+    "autor": "Carlos",
+    "data_criacao": "2025-11-01T15:20:00Z"
+  },
+  {
+    "id": 10,
+    "titulo": "Nova documentação disponível",
+    "conteudo": "A documentação atualizada do sistema foi publicada no portal interno.",
+    "autor": "Admin",
+    "data_criacao": "2025-11-02T07:45:00Z"
+  },
+  {
+    "id": 11,
+    "titulo": "Componente personalizado",
+    "conteudo": "Alguém tem um exemplo de componente de upload de imagem com preview?",
+    "autor": "Rafael",
+    "data_criacao": "2025-11-03T16:50:00Z"
+  },
+  {
+    "id": 12,
+    "titulo": "Manutenção programada",
+    "conteudo": "O sistema ficará indisponível por 30 minutos nesta quinta-feira para ajustes.",
+    "autor": "Admin",
+    "data_criacao": "2025-11-04T10:00:00Z"
+  }
+]
